@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Arlinda Nails</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" asp-controller="Home" asp-action="Index">
+                <span class="brand-logo"></span>
+                <span class="brand-text">Arlinda</span>
+                <span class="brand-accent">Nails</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="Home" asp-action="Index">
+                            <i class="bi bi-house-heart"></i> Kryefaqja
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="Services" asp-action="Index">
+                            <i class="bi bi-stars"></i> Llojet e Thonjëve
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="Contact" asp-action="Index">
+                            <i class="bi bi-telephone"></i> Kontakti
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        @RenderBody()
+    </main>
+
+    <footer class="footer bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="text-gold mb-3">
+                        <span class="brand-logo"></span> Arlinda Nails
+                    </h5>
+                    <p class="text-light">
+                        Saloni juaj i besuar për manikyr, pedikyr dhe nail art në Gjilan.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/nails_arlindaa" target="_blank" class="text-white me-3">
+                            <i class="bi bi-instagram fs-4"></i> @@nails_arlindaa
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h6 class="text-uppercase mb-3">Menu</h6>
+                    <ul class="list-unstyled">
+                        <li><a asp-controller="Home" asp-action="Index" class="text-light text-decoration-none">Kryefaqja</a></li>
+                        <li><a asp-controller="Services" asp-action="Index" class="text-light text-decoration-none">Llojet e Thonjëve</a></li>
+                        <li><a asp-controller="Contact" asp-action="Index" class="text-light text-decoration-none">Kontakti</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h6 class="text-uppercase mb-3">Kontakt</h6>
+                    <ul class="list-unstyled text-light">
+                        <li class="mb-2"><i class="bi bi-geo-alt me-2"></i> Përballë Bonami, Gjilan</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2"></i> +383 44 123 456</li>
+                        <li class="mb-2"><i class="bi bi-instagram me-2"></i> @@nails_arlindaa</li>
+                        <li><i class="bi bi-clock me-2"></i> E Hënë - E Shtunë: 09:00 - 20:00</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4" />
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 Arlinda Nails. Të gjitha të drejtat e rezervuara.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

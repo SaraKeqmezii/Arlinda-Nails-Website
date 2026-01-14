@@ -1,0 +1,101 @@
+@{
+    ViewData["Title"] = "Kryefaqja";
+}
+
+<section class="hero-section">
+    <div class="container">
+        <div class="row align-items-center min-vh-100">
+            <div class="col-lg-7 hero-content">
+                <h1 class="display-3 fw-bold mb-4">
+                    <span class="text-gold">Bukuria</span> e Thonjve Tuaj
+                </h1>
+                <p class="lead mb-4 text-dark">
+                    Mirë se vini në Arlinda Nails - saloni juaj i besuar për manikyr, 
+                    pedikyr dhe nail art në Gjilan. Shërbime profesionale për bukurinë e duarve tuaja.
+                </p>
+                <div class="hero-buttons">
+                    <a asp-controller="Services" asp-action="Index" class="btn btn-gold btn-lg me-3">
+                        <i class="bi bi-stars me-2"></i>Llojet e Thonjëve
+                    </a>
+                    <a asp-controller="Contact" asp-action="Index" class="btn btn-outline-gold btn-lg">
+                        <i class="bi bi-telephone me-2"></i>Na Kontaktoni
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-5 text-center">
+                <div class="hero-profile-image">
+                    <img src="~/images/gallery/Fotojaprofilit.png" alt="Arlinda Nails" class="profile-oval">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5 bg-cream">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-md-4 mb-4">
+                <div class="feature-card p-4">
+                    <div class="feature-icon mb-3">
+                        <i class="bi bi-award fs-1"></i>
+                    </div>
+                    <h4>Cilësi Premium</h4>
+                    <p class="text-muted">Përdorim vetëm produkte të markave të njohura botërore.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="feature-card p-4">
+                    <div class="feature-icon mb-3">
+                        <i class="bi bi-person-hearts fs-1"></i>
+                    </div>
+                    <h4>Specialiste të Certifikuara</h4>
+                    <p class="text-muted">Ekipi ynë ka përvojë dhe trajnime profesionale.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="feature-card p-4">
+                    <div class="feature-icon mb-3">
+                        <i class="bi bi-shield-check fs-1"></i>
+                    </div>
+                    <h4>Higjienë Maksimale</h4>
+                    <p class="text-muted">Standardet më të larta të higjienës dhe sterilizimit.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container text-center">
+        <h2 class="display-5 fw-bold mb-4">Rezervo <span class="text-gold">Terminin</span> Tënd</h2>
+        <p class="lead text-muted mb-4">Na kontaktoni për të rezervuar terminin tuaj</p>
+        
+        <div class="row g-4 mb-5 justify-content-center">
+            <div class="col-md-4 col-sm-6">
+                <div class="gallery-showcase">
+                    <img src="~/images/gallery/Foto1.png" 
+                         alt="Gel Nails" class="img-fluid rounded-4 shadow">
+                    <div class="gallery-label">Gel</div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6">
+                <div class="gallery-showcase">
+                    <img src="~/images/gallery/Foto2.png" 
+                         alt="Tipsa Nails" class="img-fluid rounded-4 shadow">
+                    <div class="gallery-label">Tipsa</div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6">
+                <div class="gallery-showcase">
+                    <img src="~/images/gallery/Foto3.png" 
+                         alt="Nail Art Design" class="img-fluid rounded-4 shadow">
+                    <div class="gallery-label">Dizajn</div>
+                </div>
+            </div>
+        </div>
+        
+        <a asp-controller="Contact" asp-action="Index" class="btn btn-gold btn-lg">
+            <i class="bi bi-calendar-check me-2"></i>Rezervo Tani
+        </a>
+    </div>
+</section>
